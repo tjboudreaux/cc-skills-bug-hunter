@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bug-hunter",
+  "description": "Adversarial multi-agent bug hunting for codebases",
+  "owner": {
+    "name": "Travis Boudreaux"
+  },
+  "plugins": [
+    {
+      "name": "bug-hunter",
+      "description": "Multi-agent adversarial bug hunting pipeline with scoring",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bug-hunt",
+        "./skills/bug-finder",
+        "./skills/bug-review"
+      ],
+      "category": "development"
+    }
+  ]
+}
